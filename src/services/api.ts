@@ -1,5 +1,7 @@
 // API service for PDF operations
-const API_BASE_URL = 'http://localhost:3001/api';
+const API_BASE_URL = import.meta.env.PROD 
+  ? 'https://isuruD10102-pdf2word-toolkit-production.up.railway.app/api'
+  : 'http://localhost:3001/api';
 
 export interface UploadResponse {
   success: boolean;
