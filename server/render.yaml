@@ -1,0 +1,9 @@
+version: 1
+build:
+  commands:
+    - npm install
+start:
+  command: npm start
+env:
+  - key: NODE_ENV
+    value: production
